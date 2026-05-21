@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="دار أثير للعطور الفاخرة - عطور تُصاغ لتروي قصتك الفريدة بمكونات طبيعية نادرة واختبار تفاعلي مبتكر لتحديد عطرك المخصص">
+    <meta name="keywords" content="عطور فاخرة, عطر مخصص, عود كمبودي, ورد طائفي, عنبر سيامي, أثير للعطور, تصميم عطور, عطور VIP">
+    <meta name="author" content="دار أثير للعطور">
+    <title>دار أثير للعطور | صياغة الأناقة والخلود</title>
+    
+    <!-- Open Graph for Social Share -->
+    <meta property="og:title" content="دار أثير للعطور | صياغة الأناقة والخلود">
+    <meta property="og:description" content="اكتشف عطرك الشخصي المصمم حصرياً لك بمكونات نادرة وتوليفة تعكس جينات كاريزمتك الفريدة.">
+    <meta property="og:image" content="assets/perfume_hero.png">
+    <meta property="og:type" content="website">
+
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Luxury Glowing Background and Particle Canvas -->
+    <div class="luxury-glow-bg"></div>
+    <div class="glow-orb glow-orb-1"></div>
+    <div class="glow-orb glow-orb-2"></div>
+    <canvas id="gold-dust-canvas"></canvas>
+
+    <!-- HEADER / NAVIGATION -->
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo gold-text" id="brand-logo">
+                <svg class="logo-icon" viewBox="0 0 512 512">
+                    <path d="M256,0C114.62,0,0,114.62,0,256S114.62,512,256,512,512,397.38,512,256,397.38,0,256,0Zm0,416c-88.37,0-160-71.63-160-160S167.63,96,256,96s160,71.63,160,160S344.37,416,256,416Z"/>
+                    <path d="M256,128c-70.69,0-128,57.31-128,128s57.31,128,128,128,128-57.31,128-128S326.69,128,256,128Zm0,192a64,64,0,1,1,64-64A64.07,64.07,0,0,1,256,320Z"/>
+                </svg>
+                أثــيـر
+            </a>
+            
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#hero">الرئيسية</a></li>
+                    <li><a href="#philosophy">فلسفتنا</a></li>
+                    <li><a href="#ingredients">المكونات النادرة</a></li>
+                    <li><a href="#profiler">مصمم العطور التفاعلي</a></li>
+                    <li><a href="#testimonials">آراء النخبة</a></li>
+                    <li><a href="#vip-booking">حجز VIP</a></li>
+                </ul>
+            </nav>
+
+            <div style="display: flex; align-items: center; gap: 15px;">
+                <a href="#profiler" class="btn-luxury" style="padding: 8px 20px; font-size: 0.85rem;" id="nav-quiz-cta">صمم عطرك</a>
+                <button class="menu-toggle" aria-label="قائمة التنقل">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        
+        <!-- HERO SECTION -->
+        <section class="hero" id="hero">
+            <div class="hero-container">
+                <div class="hero-content reveal-element">
+                    <span class="hero-subtitle">فن العطور الفاخرة</span>
+                    <h1 class="hero-title gold-text">عطور تُصاغ لتروي<br>قصتك الفريدة</h1>
+                    <p class="hero-desc">نهتدي في دار أثير بأكثر المكونات ندرة في العالم، لنصوغ لك توليفة عطرية تتجاوز المألوف، وتجسد تفاصيل شخصيتك الفاتنة في زجاجة فخمة متفردة.</p>
+                    <div class="hero-actions">
+                        <a href="#profiler" class="btn-luxury" id="hero-primary-cta">ابدأ اختبار التصميم التفاعلي</a>
+                        <a href="#vip-booking" class="btn-luxury-outline" id="hero-secondary-cta">حجز استشارة خاصة</a>
+                    </div>
+                </div>
+
+                <div class="hero-visual reveal-element" style="transition-delay: 0.2s;">
+                    <div class="hero-img-wrapper">
+                        <img src="assets/perfume_hero.png" alt="زجاجة عطر دار أثير الفاخرة" class="hero-img" id="main-hero-image">
+                    </div>
+                    <div class="floating-perfume-badge">
+                        <span class="badge-title gold-text">مكونات نقية 100%</span>
+                        <span class="badge-text">عود طبيعي، عنبر سيامي، ورد طائفي</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BRAND PHILOSOPHY -->
+        <section class="section" id="philosophy" style="background: rgba(4, 10, 8, 0.3);">
+            <div class="section-container">
+                <div class="section-header reveal-element">
+                    <span class="section-subtitle">جذور فخامتنا</span>
+                    <h2 class="section-title gold-text gold-border-bottom">فلسفة الدار الإبداعية</h2>
+                    <p class="section-desc">في دار أثير، نحن لا نخلط الزيوت العطرية، بل نصنع كاريزما تدوم ونخلد لحظات لا تُنسى من الفخامة المتكاملة.</p>
+                </div>
+
+                <div class="philosophy-grid">
+                    <!-- Philosophy Card 1 -->
+                    <div class="philosophy-card reveal-element">
+                        <div class="philosophy-icon-wrapper">
+                            <svg class="philosophy-icon" viewBox="0 0 512 512">
+                                <path d="M256,160c-52.93,0-96,43.07-96,96s43.07,96,96,96,96-43.07,96-96S308.93,160,256,160Zm0,144c-26.47,0-48-21.53-48-48s21.53-48,48-48,48,21.53,48,48S282.47,304,256,304Z"/>
+                                <path d="M435.84,362.88l-49-84.81c5.78-14,9.16-29.35,9.16-45.57a140.42,140.42,0,0,0-20.5-72.36l49-84.81a16,16,0,0,0-5.86-21.86L395.77,39a16,16,0,0,0-21.86,5.86l-49,84.81A140.42,140.42,0,0,0,256,112a140.42,140.42,0,0,0-68.91,17.65L138.09,44.83A16,16,0,0,0,116.23,39l-23.86,14.5a16,16,0,0,0-5.86,21.86l49,84.81A140.42,140.42,0,0,0,115,232.5c0,16.22,3.38,31.54,9.16,45.57l-49,84.81a16,16,0,0,0,5.86,21.86L104.9,399.2a16,16,0,0,0,21.86-5.86l49-84.81c19.14,14.65,42.79,23.47,68.29,23.47a140.42,140.42,0,0,0,68.91-17.65l49,84.81a16,16,0,0,0,21.86,5.86l23.86-14.5A16,16,0,0,0,435.84,362.88Zm-179.84-46.88A80,80,0,1,1,336,236,80.09,80.09,0,0,1,256,316Z"/>
+                            </svg>
+                        </div>
+                        <h3>مكونات حصرية نادرة</h3>
+                        <p>نجوب قارات العالم لنحصل على العود الكمبودي الفاخر، والورد الطائفي النقي الذي يقطف فجراً، والعنبر الطبيعي ذي التخمير الطويل الخالي تماماً من الإضافات الاصطناعية.</p>
+                    </div>
+
+                    <!-- Philosophy Card 2 -->
+                    <div class="philosophy-card reveal-element" style="transition-delay: 0.15s;">
+                        <div class="philosophy-icon-wrapper">
+                            <svg class="philosophy-icon" viewBox="0 0 512 512">
+                                <path d="M495.93,121.73A32,32,0,0,0,480,112H320a16,16,0,0,0-11.31,4.69l-48,48a16,16,0,0,0,0,22.62l48,48A16,16,0,0,0,320,240H480a32,32,0,0,0,31.93-34.27C509.39,171.18,504.14,136.63,495.93,121.73Z"/>
+                                <path d="M243.31,164.69a16,16,0,0,0-22.62,0l-48,48A16,16,0,0,0,172.69,235.31l48,48a16,16,0,0,0,22.62-22.62L206.63,224H336a16,16,0,0,0,0-32H206.63Z"/>
+                                <path d="M140.69,276.69a16,16,0,0,0-22.62,0L70,324.7a16,16,0,0,0,0,22.62l48.05,48a16,16,0,0,0,22.62-22.62L104,336H448a32,32,0,0,0,31.93-34.27c-2.54-34.55-7.79-69.1-16-84A32,32,0,0,0,448,208H288v32H448s5.25,28.82,7.32,64H104l36.69-36.69A16,16,0,0,0,140.69,276.69Z"/>
+                            </svg>
+                        </div>
+                        <h3>حرفية العطور النخبوية</h3>
+                        <p>تصاغ عطورنا بواسطة أمهر خبراء العطور العالميين عبر تقطير كلاسيكي دقيق على فترات متباعدة، مما يضمن ثباتاً أسطورياً وانتشاراً يفرض هيبتك في المكان.</p>
+                    </div>
+
+                    <!-- Philosophy Card 3 -->
+                    <div class="philosophy-card reveal-element" style="transition-delay: 0.3s;">
+                        <div class="philosophy-icon-wrapper">
+                            <svg class="philosophy-icon" viewBox="0 0 512 512">
+                                <path d="M256,0C114.62,0,0,114.62,0,256s114.62,256,256,256,256-114.62,256-256S397.38,0,256,0Zm0,464C141.31,464,48,370.69,48,256S141.31,48,256,48s208,93.31,208,208S370.69,464,256,464Z"/>
+                                <path d="M371,155a16,16,0,0,0-22.62,0l-121,121L189,237.53a16,16,0,1,0-22.62,22.62l50,50a16,16,0,0,0,22.62,0l132-132A16,16,0,0,0,371,155Z"/>
+                            </svg>
+                        </div>
+                        <h3>التفرد المطلق والخلود</h3>
+                        <p>نحن نؤمن بأن العطر كبصمة الإصبع؛ لا يجب أن يشبهك فيه أحد. لذا نهتم بصياغة تركيبات عطرية مخصصة بناءً على سمات شخصيتك وتفضيلاتك الحسية النخبوية.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- THE INGREDIENTS EXHIBITION -->
+        <section class="section" id="ingredients">
+            <div class="section-container">
+                <div class="section-header reveal-element">
+                    <span class="section-subtitle">من وحي الطبيعة النادرة</span>
+                    <h2 class="section-title gold-text gold-border-bottom">توليفات ملكية من أقاصي الأرض</h2>
+                    <p class="section-desc">مكونات نادرة مصطفاة بعناية فائقة تمثل الركائز الهيكلية لعطور دار أثير الفخمة.</p>
+                </div>
+
+                <div class="ingredients-grid">
+                    <!-- Ingredient 1: Oud -->
+                    <div class="ingredient-card reveal-element" id="card-oud">
+                        <img src="assets/oud.png" alt="العود الكمبودي الفاخر" class="ingredient-img">
+                        <div class="ingredient-overlay">
+                            <span class="ingredient-badge">شرقي ملكي</span>
+                            <h3>العود الكمبودي المعتق</h3>
+                            <p class="ingredient-desc">خشب عود أصيل يتم جلبه من غابات كمبوديا المعزولة، معتق لأكثر من عشر سنوات ليمنح العطر عمقاً، فخامة، وثباتاً أسطورياً يدوم لأيام.</p>
+                        </div>
+                    </div>
+
+                    <!-- Ingredient 2: Rose -->
+                    <div class="ingredient-card reveal-element" style="transition-delay: 0.15s;" id="card-rose">
+                        <img src="assets/rose.png" alt="الورد الطائفي النقي" class="ingredient-img">
+                        <div class="ingredient-overlay">
+                            <span class="ingredient-badge">مخملي زهري</span>
+                            <h3>الورد الطائفي الفاخر</h3>
+                            <p class="ingredient-desc">يُقطف فجراً في مرتفعات الطائف بالمملكة العربية السعودية عند القمة العطرية للأوراق، ليعطي هالة مفعمة بالانتعاش المخملي والأناقة الشفافة.</p>
+                        </div>
+                    </div>
+
+                    <!-- Ingredient 3: Amber -->
+                    <div class="ingredient-card reveal-element" style="transition-delay: 0.3s;" id="card-amber">
+                        <img src="assets/amber.png" alt="العنبر السائل النادر" class="ingredient-img">
+                        <div class="ingredient-overlay">
+                            <span class="ingredient-badge">دافئ وغموض</span>
+                            <h3>العنبر السيامي السائل</h3>
+                            <p class="ingredient-desc">راتينج عنبر طبيعي نقي يضفي دفئاً ساحراً وإشراقاً ذهبياً يعزز جاذبية المكونات الأخرى، ويمنح روحاً غامضة وجاذبية دافئة لا تقاوم.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- INTERACTIVE PERFUME PROFILER -->
+        <section class="section" id="profiler" style="background: linear-gradient(180deg, var(--bg-deep) 0%, rgba(5, 37, 30, 0.25) 50%, var(--bg-deep) 100%);">
+            <div class="section-container">
+                <div class="section-header reveal-element">
+                    <span class="section-subtitle">ابتكار ذكي وتفاعل فاخر</span>
+                    <h2 class="section-title gold-text gold-border-bottom">مصمم العطور التفاعلي الذكي</h2>
+                    <p class="section-desc">أجب عن 3 أسئلة قصيرة وسيقوم خوارزميتنا العطرية الفاخرة بتحليل تفضيلاتك الحركية واقتراح التركيبة المثالية لهيبتك وحضورك.</p>
+                </div>
+
+                <div class="profiler-box reveal-element" id="interactive-quiz-container">
+                    
+                    <!-- Quiz Progress Bar -->
+                    <div class="quiz-progress-bar">
+                        <div class="quiz-progress"></div>
+                    </div>
+
+                    <div id="quiz-questions-content">
+                        <!-- Step 1: Presence -->
+                        <div class="quiz-step active" data-step="1">
+                            <h3 class="quiz-question">1. ما الذي يعبر عن حضورك المفضل وطبيعة كاريزمتك؟</h3>
+                            <div class="quiz-options">
+                                <div class="quiz-option" data-question="personality" data-value="royal">
+                                    <svg class="quiz-option-icon" viewBox="0 0 512 512">
+                                        <path d="M448,128c-12.78,0-23.77,7.44-29.28,18l-80.4,40.2a64,64,0,0,0-58.64,0l-57.36-28.68a64,64,0,0,0-58.64,0L114.72,139C109.21,128.44,98.22,121,85.44,121c-22.12,0-40,17.88-40,40,0,17.43,11.24,32,27,37.52L124,357.73A32,32,0,0,0,154.26,380H357.73A32,32,0,0,0,388,357.73L439.6,198.5c15.76-5.52,27-20.09,27-37.5C466.6,143.12,448.72,128,448,128ZM352,432H160a16,16,0,0,0,0,32H352a16,16,0,0,0,0-32Z"/>
+                                    </svg>
+                                    <span class="quiz-option-title">رسمي، مهيب وقيادي</span>
+                                </div>
+                                <div class="quiz-option" data-question="personality" data-value="mysterious">
+                                    <svg class="quiz-option-icon" viewBox="0 0 512 512">
+                                        <path d="M256,128A128,128,0,0,0,128,256c0,52.93,32.32,98.15,78.6,117.77-1.12-4.14-1.72-8.5-1.72-13A88.1,88.1,0,0,1,292.88,272.7c-17-10.42-28.88-29-28.88-50.7,0-32.37,26.13-58.5,58.5-58.5s58.5,26.13,58.5,58.5c0,21.68-11.88,40.28-28.88,50.7a88.1,88.1,0,0,1,88,88c0,4.47-.6,8.83-1.72,13C481.68,354.15,512,308.93,512,256A128,128,0,0,0,371.36,134.64C354.15,78.32,308.93,48,256,48S157.85,78.32,140.64,134.64C72.8,141.36,16,198.54,16,270.82c0,79.52,78.48,144,175.25,144,46.12,0,87.7-14.65,117.75-38.3C339,400.17,380.58,414.82,426.7,414.82c96.77,0,175.25-64.48,175.25-144C601.95,198.54,545.15,141.36,435.84,134.64A128,128,0,0,0,256,128Z"/>
+                                    </svg>
+                                    <span class="quiz-option-title">غامض، مخملي ودافئ</span>
+                                </div>
+                                <div class="quiz-option" data-question="personality" data-value="classic">
+                                    <svg class="quiz-option-icon" viewBox="0 0 512 512">
+                                        <path d="M256,0C114.62,0,0,114.62,0,256S114.62,512,256,512,512,397.38,512,256,397.38,0,256,0Zm0,416c-88.37,0-160-71.63-160-160S167.63,96,256,96s160,71.63,160,160S344.37,416,256,416Z"/>
+                                    </svg>
+                                    <span class="quiz-option-title">هادئ، ناعم وكلاسيكي</span>
+                                </div>
+                                <div class="quiz-option" data-question="personality" data-value="vital">
+                                    <svg class="quiz-option-icon" viewBox="0 0 512 512">
+                                        <path d="M256,48C141.31,48,48,141.31,48,256c0,95.14,64.29,175.54,151.75,200.72-2.14-11-3.75-22.37-3.75-34.72,0-63.5,51.5-115,115-115,18.77,0,36.27,4.52,51.7,12.44A208,208,0,0,0,464,256C464,141.31,370.69,48,256,48Zm80,144a32,32,0,1,1-32,32A32,32,0,0,1,336,192Zm-160,0a32,32,0,1,1-32,32A32,32,0,0,1,176,192Z"/>
+                                    </svg>
+                                    <span class="quiz-option-title">حيوي، متجدد ومنعش</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Step 2: Season -->
+                        <div class="quiz-step" data-step="2">
+                            <h3 class="quiz-question">2. ما هي الأجواء الجوية والمواسم التي تستحضر شغفك؟</h3>
+                            <div class="quiz-options">
+                                <div class="quiz-option" data-question="season" data-value="winter">
+                                    <span class="quiz-option-title">الأمسيات الشتوية الفخمة</span>
+                                </div>
+                                <div class="quiz-option" data-question="season" data-value="spring">
+                                    <span class="quiz-option-title">الأيام الربيعية العليلة</span>
+                                </div>
+                                <div class="quiz-option" data-question="season" data-value="autumn">
+                                    <span class="quiz-option-title">ليالي الخريف الدافئة الهادئة</span>
+                                </div>
+                                <div class="quiz-option" data-question="season" data-value="summer">
+                                    <span class="quiz-option-title">الأجواء الصيفية المنعشة الجريئة</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Step 3: Intensity -->
+                        <div class="quiz-step" data-step="3">
+                            <h3 class="quiz-question">3. كيف تفضل تركيز ووقع العطر عند مرورك بالمجالس؟</h3>
+                            <div class="quiz-options">
+                                <div class="quiz-option" data-question="intensity" data-value="strong">
+                                    <span class="quiz-option-title">قوي وفواح يترك أثراً عريضاً يدوم طويلاً</span>
+                                </div>
+                                <div class="quiz-option" data-question="intensity" data-value="light">
+                                    <span class="quiz-option-title">ناعم، حميمي ودافئ يداعب الحواس بلطف</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quiz Buttons -->
+                    <div class="quiz-nav-buttons">
+                        <button class="btn-luxury-outline" id="quiz-prev" style="visibility: hidden;">السابق</button>
+                        <button class="btn-luxury" id="quiz-next" disabled>التالي</button>
+                    </div>
+
+                    <!-- Quiz Loader (Invisible Initially) -->
+                    <div id="quiz-loader" class="result-loader" style="display: none;">
+                        <div class="luxury-spinner"></div>
+                        <h3 class="gold-text">جاري صياغة جزيئات عطرك الخاص...</h3>
+                        <p style="color: var(--color-text-muted);">يقوم خبراؤنا بتحليل إجاباتك لمطابقتها مع أكثر الزيوت العطرية ندرة وقيمة.</p>
+                    </div>
+
+                    <!-- Quiz Result Card (Invisible Initially) -->
+                    <div id="quiz-result" class="result-container" style="display: none;">
+                        <span class="section-subtitle">توليفة حصرية مصممة لك</span>
+                        <div class="result-card">
+                            <div style="display: flex; justify-content: center;">
+                                <img src="assets/perfume_hero.png" alt="عطرك الموصى به" class="result-perfume-img" id="result-perfume-img">
+                            </div>
+                            <div class="result-details">
+                                <h3 id="result-perfume-name" class="gold-text">أثير العود الملكي (Royal Oud)</h3>
+                                <h4 id="result-perfume-subtitle" style="color: var(--color-gold-bright); font-size: 1.1rem; margin-bottom: 10px;">عطر النخبة والمهابة الملكية</h4>
+                                <div class="result-ingredients" id="result-ingredients-tags">
+                                    <span class="ingredient-tag">العود الكمبودي</span>
+                                    <span class="ingredient-tag">الورد الطائفي</span>
+                                    <span class="ingredient-tag">العنبر الدافئ</span>
+                                </div>
+                                <p id="result-perfume-desc" class="result-desc">توليفة ساحرة تجمع بين عمق العود الكمبودي النادر، ونفحات العنبر الذهبي الدافئ، تتوجها بتلات من الورد الطائفي الندي. يعبر عن شخصية تجمع بين القوة والأصالة والجاذبية الطاغية.</p>
+                                <div style="display: flex; gap: 15px;">
+                                    <button class="btn-luxury" id="order-recommended-scent">احجز اقتناء هذا العطر فوراً</button>
+                                    <button class="btn-luxury-outline" id="reset-quiz-btn">إعادة الاختبار</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- VIP TESTIMONIALS -->
+        <section class="section" id="testimonials">
+            <div class="section-container">
+                <div class="section-header reveal-element">
+                    <span class="section-subtitle">مراجعات النخبة</span>
+                    <h2 class="section-title gold-text gold-border-bottom">شهادات من عشاق الفخامة</h2>
+                    <p class="section-desc">ماذا يقول كبار الشخصيات والعملاء المميزون عن تجربتهم الحسية الفريدة مع عطور دار أثير.</p>
+                </div>
+
+                <div class="testimonials-slider">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-card reveal-element">
+                        <span class="quote-icon">“</span>
+                        <div class="stars">★★★★★</div>
+                        <p class="testimonial-text">"اقتنيت عطر أثير الملكي المصمم خصيصاً لي بناءً على هذا الاختبار المذهل. الثبات والفوحان يتجاوز الوصف؛ أصبح هذا العطر بمثابة توقيعي الشخصي في كل مجلس رسمي أحضره."</p>
+                        <div class="client-info">
+                            <img src="assets/oud.png" alt="الشيخ خالد آل سعود" class="client-avatar" style="object-fit: cover;">
+                            <div>
+                                <h4 class="client-name">صاحب السمو الأمير خالد آل سعود</h4>
+                                <span class="client-title">عميل VIP دائم</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-card reveal-element" style="transition-delay: 0.15s;">
+                        <span class="quote-icon">“</span>
+                        <div class="stars">★★★★★</div>
+                        <p class="testimonial-text">"كمصممة أزياء، أبحث دائماً عن التميز والفرادة. عطر سر الشرق الذي اقترحه لي الاختبار منحني حضوراً استثنائياً في أسبوع الموضة بباريس، وجلب لي مئات الأسئلة عن هوية عطري الفاتن."</p>
+                        <div class="client-info">
+                            <img src="assets/rose.png" alt="ليلى الماجد" class="client-avatar" style="object-fit: cover;">
+                            <div>
+                                <h4 class="client-name">الأستاذة ياسمين الشمري</h4>
+                                <span class="client-title">مصممة أزياء راقية</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-card reveal-element" style="transition-delay: 0.3s;">
+                        <span class="quote-icon">“</span>
+                        <div class="stars">★★★★★</div>
+                        <p class="testimonial-text">"إن تجربة اقتناء عطر من دار أثير ليست مجرد عملية شراء، بل رحلة فنية وثقافية راقية تأخذك لأعماق الطبيعة النادرة. الحرفية في التعامل وسرعة التوصيل تضاهي أفخم الماركات العالمية."</p>
+                        <div class="client-info">
+                            <img src="assets/amber.png" alt="أحمد الهاشمي" class="client-avatar" style="object-fit: cover;">
+                            <div>
+                                <h4 class="client-name">الدكتور أحمد الهاشمي</h4>
+                                <span class="client-title">رجل أعمال ومستشار دولي</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- VIP PRE-ORDER / RESERVATION FORM -->
+        <section class="section vip-section" id="vip-booking">
+            <div class="section-container">
+                <div class="section-header reveal-element">
+                    <span class="section-subtitle">انضم لعالم الصفوة</span>
+                    <h2 class="section-title gold-text gold-border-bottom">طلب اقتناء وحجز VIP استثنائي</h2>
+                    <p class="section-desc">سجل بياناتك للانضمام إلى قائمة النخبة المتاح لهم اقتناء إصداراتنا العطرية الخاصة والمحدودة، أو احجز جلسة استشارة عطرية مباشرة مع خبيرنا لصياغة عطر DNA فريد.</p>
+                </div>
+
+                <div class="form-box reveal-element">
+                    <!-- Form success state overlay -->
+                    <div class="form-success-overlay">
+                        <div class="success-icon-wrapper">
+                            <svg class="success-icon" viewBox="0 0 512 512">
+                                <path d="M186.3,372.28a16,16,0,0,1-11.31-4.69L80.61,273.2a16,16,0,0,1,22.62-22.62L175,322.89,408.77,89.12a16,16,0,1,1,22.62,22.62L197.61,367.59A16,16,0,0,1,186.3,372.28Z"/>
+                            </svg>
+                        </div>
+                        <h3 class="gold-text">أهلاً بك في مجتمع النخبة</h3>
+                        <p>لقد تم تسجيل طلب الانضمام وحجز الاستشارة بنجاح. سيتواصل معكم خبير العطور الخاص بدار أثير عبر الهاتف خلال 24 ساعة لتنسيق تفاصيل جلستكم الحسية وتأكيد طلبكم.</p>
+                        <button class="btn-luxury-outline" id="close-success-btn" style="margin-top: 30px;">حسناً، شكراً لكم</button>
+                    </div>
+
+                    <form id="vip-order-form">
+                        <div class="form-group">
+                            <input type="text" id="vip-name" class="form-input" placeholder=" " required>
+                            <label for="vip-name" class="form-label">الاسم الكامل لسيادتكم</label>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="tel" id="vip-phone" class="form-input" placeholder=" " required>
+                            <label for="vip-phone" class="form-label">رقم الهاتف الجوال (مع كود الدولة)</label>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="email" id="vip-email" class="form-input" placeholder=" " required>
+                            <label for="vip-email" class="form-label">عنوان البريد الإلكتروني الفاخر</label>
+                        </div>
+
+                        <div class="form-group select-wrapper">
+                            <select id="fragrance-interest">
+                                <option value="" disabled selected>اختر العطر أو الخدمة المطلوبة</option>
+                                <option value="أثير العود الملكي (Royal Oud)">أثير العود الملكي (Royal Oud) - عطر مصمم</option>
+                                <option value="سر الشرق الغامض (Mystic Amber)">سر الشرق الغامض (Mystic Amber) - عطر مصمم</option>
+                                <option value="شذى النخبة (Elysian Breeze)">شذى النخبة (Elysian Breeze) - عطر مصمم</option>
+                                <option value="custom-consultation">طلب جلسة صياغة عطر DNA خاص بالكامل</option>
+                                <option value="limited-luxury-set">مجموعة أثير الفخمة الكاملة المحدودة</option>
+                            </select>
+                        </div>
+
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="vip-privacy" required checked>
+                            <label for="vip-privacy">أوافق على تلقي دعوات المعارض العطرية الخاصة بدار أثير وشروط الخصوصية الفاخرة.</label>
+                        </div>
+
+                        <button type="submit" class="btn-luxury">إرسال طلب الانضمام والطلب الفوري</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-about">
+                <a href="#" class="logo gold-text" style="margin-bottom: 20px; font-size: 2.5rem;">
+                    أثــيـر
+                </a>
+                <p>دار أثير هي تجسيد إبداعي للفخامة الشرقية العتيقة ممتزجة بالعلوم الحديثة، نصنع عطوراً مخصصة تترجم ملامح روحك وتوقعاتك الساحرة.</p>
+                <div class="social-links">
+                    <a href="#" class="social-icon" aria-label="انستقرام">
+                        <svg viewBox="0 0 448 512"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.9c-41.4 0-75-33.6-75-75s33.6-75 75-75 75 33.6 75 75-33.6 75-75 75zm132-205c0 14.9-12.1 27-27 27s-27-12.1-27-27 12.1-27 27-27 27 12.1 27 27zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM400 385.8c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg>
+                    </a>
+                    <a href="#" class="social-icon" aria-label="تويتر">
+                        <svg viewBox="0 0 512 512"><path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"/></svg>
+                    </a>
+                    <a href="#" class="social-icon" aria-label="فيسبوك">
+                        <svg viewBox="0 0 320 512"><path d="M80 299.3V256H128V170c0-63.7 38.6-98.3 95.3-98.3 27.2 0 55.7 4.8 55.7 4.8V138h-31.4c-31.6 0-41.5 19.6-41.5 39.7V256h62.8l-10 43.3H206.2V416H128V299.3H80z"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h4>روابط سريعة</h4>
+                <ul>
+                    <li><a href="#hero">الرئيسية</a></li>
+                    <li><a href="#philosophy">فلسفتنا وفريقنا</a></li>
+                    <li><a href="#ingredients">معرض المكونات النادرة</a></li>
+                    <li><a href="#profiler">مصمم العطور التفاعلي</a></li>
+                    <li><a href="#vip-booking">بوابة الطلب وحجز VIP</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>تواصل مع الدار</h4>
+                <ul class="footer-contact-info">
+                    <li>
+                        <svg class="footer-contact-icon" viewBox="0 0 512 512">
+                            <path d="M256,0C152.9,0,69.5,83.4,69.5,186.5c0,119,165.6,310.2,172.6,318.2a16,16,0,0,0,23.8,0c7-8,172.6-199.2,172.6-318.2C442.5,83.4,359.1,0,256,0Zm0,280a93.5,93.5,0,1,1,93.5-93.5A93.61,93.61,0,0,1,256,280Z"/>
+                        </svg>
+                        حي الروضة الفاخر، ص.ب 8812، الرياض، المملكة العربية السعودية
+                    </li>
+                    <li>
+                        <svg class="footer-contact-icon" viewBox="0 0 512 512">
+                            <path d="M437.33,85.33H74.67C33.6,85.33,0,118.93,0,160V352c0,41.07,33.6,74.67,74.67,74.67H437.33C478.4,426.67,512,393.07,512,352V160C512,118.93,478.4,85.33,437.33,85.33ZM424,196.27,272.53,297.24a32,32,0,0,1-33.06,0L88,196.27a16,16,0,0,1,17.7-26.54l150.4,100.27,150.2-100.27a16,16,0,1,1,17.7,26.54Z"/>
+                        </svg>
+                        vip@atheerperfumes.com
+                    </li>
+                    <li>
+                        <svg class="footer-contact-icon" viewBox="0 0 512 512">
+                            <path d="M497.39,361.8l-112-48a24,24,0,0,0-28,6.9l-49.6,60.7A370.66,370.66,0,0,1,130.6,204.4l60.7-49.6a24,24,0,0,0,6.9-28l-48-112A24.16,24.16,0,0,0,122.6,0H24A24,24,0,0,0,0,24C0,293.38,218.62,512,488,512a24,24,0,0,0,24-24V389.4A24.16,24.16,0,0,0,497.39,361.8Z"/>
+                        </svg>
+                        +966 11 488 2000 (مخصص للنخبة)
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 دار أثير للعطور الفاخرة. جميع الحقوق محفوظة لسيادتكم.</p>
+            <p>صنع بكل حب وفخامة كعمل إبداعي متميز.</p>
+        </div>
+    </footer>
+
+    <!-- JS Link -->
+    <script src="js/script.js"></script>
+</body>
+</html>
